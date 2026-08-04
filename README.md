@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TourSafe AI — Authentication & User Management
 
 A production-ready authentication and user-management module for a Smart Tourism platform, built with the MERN stack + JWT + Google OAuth 2.0.
@@ -139,3 +140,6 @@ All `/api/users`, `/api/preferences`, and `/api/saved-trips` routes are protecte
 5. Try the **Sign in with Google** button (requires a valid `GOOGLE_CLIENT_ID` configured in both `.env` files).
 
 Both `backend` and `frontend` were verified to install and build/run without errors before delivery (`npm install` + `vite build` for the frontend, and a full module-load check for the backend).
+=======
+# My-First-Project
+>>>>>>> c9d5ee0cbda8952e38cbd2fdc383efee9cfbf316
